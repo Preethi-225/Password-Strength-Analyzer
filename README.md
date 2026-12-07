@@ -42,4 +42,5 @@ Password Strength Analyzer is a beginner-friendly Python cybersecurity project t
 Beginner Cybersecurity Mini Project
 
 ## Author
-Your Name
+Siva Preethi Kailasam
+
